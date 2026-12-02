@@ -121,12 +121,57 @@
              Insert your graph directly in this HTML file (for example, with an inline SVG chart),
              so that all project content remains in the four provided files.
              Do not use AI to write or interpret your scientific conclusion. -->
-        <div class="graph-placeholder">
-          <strong>INSERT YOUR SCIENTIFIC GRAPH HERE</strong>
-          <span>Insert a graph showing the key result discussed in your final conclusion. Replace this placeholder with the graph before publication.</span>
-        </div>
-        <figcaption>Key study finding · Students will add their graph here</figcaption>
+        <svg viewBox="0 0 880 400" role="img" aria-labelledby="gt gd" xmlns="http://www.w3.org/2000/svg" font-family="Arial,Helvetica,sans-serif" style="display:block;width:100%;height:auto;max-width:880px;margin:auto">
+          <title id="gt">Simpson's paradox: hospitalization rate, standard care vs AVX-7</title>
+          <desc id="gd">Within each baseline risk group the hospitalization rate falls from standard care to AVX-7 (low 9.1% to 2.6%, moderate 29.1% to 16.5%, high 68.6% to 51.3%), but for all patients grouped together it rises from 15.7% to 30.9%.</desc>
+          <rect width="880" height="400" fill="#ffffff"/>
+          <!-- grid + axis -->
+          <g stroke="#dbe5e9" stroke-width="1"><line x1="70" x2="850" y1="262.9" y2="262.9"/><line x1="70" x2="850" y1="185.7" y2="185.7"/><line x1="70" x2="850" y1="108.6" y2="108.6"/></g>
+          <line x1="70" x2="850" y1="340" y2="340" stroke="#617382" stroke-width="1.5"/>
+          <g stroke="#bed0da" stroke-width="1.5" stroke-dasharray="5 5"><line x1="260" x2="260" y1="60" y2="340"/><line x1="620" x2="620" y1="60" y2="340"/></g>
+          <g font-size="12" fill="#617382" text-anchor="end"><text x="60" y="344">0%</text><text x="60" y="267">20%</text><text x="60" y="190">40%</text><text x="60" y="113">60%</text></g>
+          <text x="18" y="205" font-size="12" fill="#617382" text-anchor="middle" transform="rotate(-90 18 205)">Hospitalization rate</text>
+          <!-- legend -->
+          <line x1="70" x2="100" y1="21" y2="21" stroke="#237892" stroke-width="4" stroke-linecap="round"/><text x="108" y="26" font-size="13" fill="#253b4d">Within each risk group (3 lines)</text>
+          <line x1="370" x2="400" y1="21" y2="21" stroke="#bd6b3b" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 5"/><text x="408" y="26" font-size="13" fill="#253b4d">All patients grouped (1 line)</text>
+          <!-- subgroup lines: low, moderate, high -->
+          <g fill="none" stroke-width="3.5" stroke-linecap="round">
+            <line x1="260" y1="304.9" x2="620" y2="330" stroke="#7fb8c8"/>
+            <line x1="260" y1="227.8" x2="620" y2="276.4" stroke="#237892"/>
+            <line x1="260" y1="75.4" x2="620" y2="142.1" stroke="#15324b"/>
+          </g>
+          <!-- global line -->
+          <line x1="260" y1="279.4" x2="620" y2="220.8" stroke="#bd6b3b" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 7"/>
+          <!-- points -->
+          <g stroke="#ffffff" stroke-width="2">
+            <circle cx="260" cy="304.9" r="6.5" fill="#7fb8c8"/><circle cx="620" cy="330" r="6.5" fill="#7fb8c8"/>
+            <circle cx="260" cy="227.8" r="6.5" fill="#237892"/><circle cx="620" cy="276.4" r="6.5" fill="#237892"/>
+            <circle cx="260" cy="75.4" r="6.5" fill="#15324b"/><circle cx="620" cy="142.1" r="6.5" fill="#15324b"/>
+            <circle cx="260" cy="279.4" r="7.5" fill="#bd6b3b"/><circle cx="620" cy="220.8" r="7.5" fill="#bd6b3b"/>
+          </g>
+          <!-- values left (standard care) -->
+          <g font-size="13" font-weight="700" text-anchor="end">
+            <text x="246" y="309" fill="#4f8fa3">9.1%</text>
+            <text x="246" y="283" fill="#bd6b3b">15.7%</text>
+            <text x="246" y="232" fill="#237892">29.1%</text>
+            <text x="246" y="80" fill="#15324b">68.6%</text>
+          </g>
+          <!-- values + names right (AVX-7) -->
+          <g font-size="13" font-weight="700">
+            <text x="634" y="334" fill="#4f8fa3">2.6%</text><text x="680" y="334" font-weight="400" fill="#253b4d">Low risk</text>
+            <text x="634" y="280" fill="#237892">16.5%</text><text x="680" y="280" font-weight="400" fill="#253b4d">Moderate risk</text>
+            <text x="634" y="225" fill="#bd6b3b">30.9%</text><text x="680" y="225" font-weight="400" fill="#253b4d">All patients</text>
+            <text x="634" y="147" fill="#15324b">51.3%</text><text x="680" y="147" font-weight="400" fill="#253b4d">High risk</text>
+          </g>
+          <!-- x labels -->
+          <g font-size="14" font-weight="700" fill="#15324b" text-anchor="middle">
+            <text x="260" y="365">Standard care</text><text x="620" y="365">AVX-7</text>
+          </g>
+          <text x="440" y="388" font-size="12" fill="#617382" text-anchor="middle">Groups: rate goes down with AVX-7. All patients grouped: rate goes up.</text>
+        </svg>
+        <figcaption>Simpson's paradox: the rate rises overall with AVX-7 (15.7% → 30.9%) but falls within each baseline risk group.</figcaption>
       </figure>
+
     </section>
   </main>
   <footer>NOVIRA-26 Hospital Research Network · Fictional teaching simulation · No real patient data · Not a clinical recommendation.</footer>
